@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": true,
+  "top_customer_pct": 13.5,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "Nextpower provides solar tracker hardware and software solutions. Removing AI does not halt the core business, classifying it as Trad_Tech and Non_AI."
+}

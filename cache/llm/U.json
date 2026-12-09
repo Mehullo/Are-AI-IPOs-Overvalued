@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": false,
+  "confidence": 5,
+  "rationale": "Unity is a real-time 3D content creation and operation platform, classified as traditional software rather than AI-core or infrastructure."
+}

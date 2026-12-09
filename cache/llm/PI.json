@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": true,
+  "top_customer_pct": 16.0,
+  "founder_led": null,
+  "confidence": 5,
+  "rationale": "Impinj provides RFID and IoT connectivity platforms. Core tech relies on RFID, not AI/ML. Significant customer concentration exists with top customers exceeding 10%."
+}

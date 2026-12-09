@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": null,
+  "confidence": 3,
+  "rationale": "F5 is an application delivery and security company, classified as traditional technology with no AI core dependency."
+}

@@ -1,0 +1,9 @@
+{
+  "category": "AI_Core",
+  "ai_tier": "AI_Application",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 4,
+  "rationale": "Auddia uses AI to segment audio and remove commercials for AM/FM radio, making its core app fundamentally dependent on AI technology."
+}

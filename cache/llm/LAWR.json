@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": null,
+  "confidence": 4,
+  "rationale": "Company provides cloud-based HR solutions and consulting; current products do not use AI technology, making it traditional tech."
+}

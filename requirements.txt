@@ -1,0 +1,13 @@
+requests
+pandas
+numpy
+beautifulsoup4
+lxml
+yfinance
+python-dotenv
+google-genai
+pydantic
+statsmodels
+scipy
+matplotlib
+seaborn

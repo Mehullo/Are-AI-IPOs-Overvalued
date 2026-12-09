@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "Digital freight platform for connecting shippers and truckers. It operates as standard marketplace technology, with no primary AI dependency."
+}

@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": true,
+  "top_customer_pct": 22.0,
+  "founder_led": null,
+  "confidence": 5,
+  "rationale": "Semiconductor and controller company for consumer electronics, facing significant customer concentration with top customer at 22% and top three at 49%."
+}

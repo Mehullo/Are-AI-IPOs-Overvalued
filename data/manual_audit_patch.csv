@@ -1,0 +1,121 @@
+ticker,company_name,ipo_date,action,category,ai_tier,ttm_rev_m,prior_fy_rev_m,yoy_growth_pct,gross_margin_pct,rd_intensity_pct,net_income_m,is_profitable,shares_out_post_ipo_m,audit_notes
+NVDA,NVIDIA CORP,1999-01-22,RECLASSIFY,Trad_Tech,Non_AI,,,,,,,,,CRITICAL LOOK-AHEAD BIAS FIX: In Jan 1999 NVIDIA was a PC gaming 3D GPU company (pre-CUDA 2006). Fails 1999 Standstill Test; must be Trad_Tech/Non_AI.
+MBLY,Mobileye B.V.,2014-08-01,RECLASSIFY,AI_Core,AI_Infrastructure,,,,,,,,,Passes Standstill Test: 2014 IPO core product was EyeQ computer-vision/ML SoC for ADAS/autonomous driving. Note: CIK 0001910139 is 2022 re-IPO; 2014 CIK is 0001607310.
+KSCP,"Knightscope, Inc.",2022-01-27,RECLASSIFY,AI_Core,AI_Application,,,,,,,,,"Passes Standstill Test: Autonomous Security Robots (ASRs) rely on computer vision, anomaly detection, and autonomous navigation."
+AIXI,Xiao-I Corp,2023-03-09,RECLASSIFY,AI_Core,AI_Application,,,,,,,,,"Passes Standstill Test: Pure-play Chinese cognitive/conversational AI platform (NLP, chatbots, voice recognition)."
+AMST,Amesite Inc.,2020-09-25,KEEP,AI_Core,AI_Application,,,,,,,,,Borderline but confirmed AI_Core/AI_Application: S-1 positions core product as AI-generated course curation/LMS engine.
+GMM,Global Mofy AI Ltd,2023-10-10,KEEP,Trad_Tech,Non_AI,,,,,,,,,AI-washing check: Listed in Oct 2023 as 'Global Mofy Metaverse Limited' (3D digital assets/virtual content); rebranded to AI later. Fails IPO-date Standstill Test.
+RYET,Ruanyun Edai Technology Inc.,2025-04-08,KEEP,Trad_Tech,Non_AI,,,,,,,,,Confirmed Trad_Tech/Non_AI: K-12 EdTech exam/homework platform; AI is a feature rather than existential product foundation.
+GOOG,GOOGLE INC.,2004-08-19,KEEP,Trad_Tech,Non_AI,,,,,,,,,Confirmed Trad_Tech/Non_AI at 2004 IPO (PageRank search & AdWords). Note: CIK 0001652044 is Alphabet (2015); 2004 S-1 is under CIK 0001288776.
+SVRE,SaverOne 2014 Ltd.,2022-06-03,KEEP,Trad_Tech,Non_AI,,,,,,,,,Confirmed Trad_Tech/Non_AI: RF-sensor driver mobile-phone distraction prevention hardware.
+MFI,MICROFINANCIAL INC,1999-02-05,EXCLUDE_NON_TECH,,,,,,,,,,,"Equipment leasing/specialty finance, not tech."
+GAFC,GREATER ATLANTIC FINANCIAL CORP,1999-06-25,EXCLUDE_NON_TECH,,,,,,,,,,,"Savings bank/financial institution, not tech."
+GEG,"NOS4-1, Inc.",2001-05-18,EXCLUDE_NON_TECH,,,,,,,,,,,"Holding company / legacy entity, not tech."
+ROC,"Rockwood Holdings, Inc.",2005-08-17,EXCLUDE_NON_TECH,,,,,,,,,,,"Specialty chemicals and lithium, not tech."
+FFHL,Fuwei Films / Baijiayun Group Ltd,2006-12-19,EXCLUDE_NON_TECH,,,,,,,,,,12.5,2006 IPO was Fuwei Films (BOPET plastic film manufacturer); became Baijiayun via reverse merger later. Exclude.
+MF,MF Global Holdings Ltd.,2007-07-20,EXCLUDE_NON_TECH,,,,,,,,,,,"Financial derivatives broker-dealer, not tech."
+JOBI,"VPR Brands, LP.",2008-12-29,EXCLUDE_NON_TECH,,,,,,,,,,,"Vaping/e-cigarette consumer products, not tech."
+PATH,NUPATHE INC.,2010-08-06,EXCLUDE_NON_TECH,,,,,,,,,,,"TICKER COLLISION: 2010 PATH is NuPathe (biopharma), NOT UiPath (2021). Exclude."
+BOX,SeaCube Container Leasing Ltd.,2010-10-28,EXCLUDE_NON_TECH,,,,,,,,,,,"TICKER COLLISION: 2010 BOX is SeaCube (shipping containers), NOT Box Inc (2015). Exclude."
+ZIP,ZIPCAR INC,2011-04-14,EXCLUDE_NON_TECH,,,,,,,,,,,Car-sharing fleet rental (also ticker collision with ZipRecruiter). Exclude or keep as consumer transport.
+Q,IQVIA HOLDINGS INC.,2013-05-09,EXCLUDE_NON_TECH,,,,,,,,,,,"Contract research organization (Quintiles healthcare CRO), not pure tech."
+WRD,"Brazos Valley Longhorn, L.L.C.",2016-12-14,EXCLUDE_NON_TECH,,,,,,,,,,,"TICKER COLLISION: 2016 WRD is WildHorse/Brazos Oil & Gas, NOT WeRide (2024). Exclude."
+GHQ.U,Iridium Communications Inc.,2008-02-19,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+HDRAU,"Inspired Entertainment, Inc.",2014-10-24,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+STLRU,"Phunware, Inc.",2016-08-19,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+MACQU,"Priority Technology Holdings, Inc.",2016-09-14,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+TKKSU,"Cheer Holding, Inc.",2018-08-16,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+CTACU,"GRID DYNAMICS HOLDINGS, INC.",2018-10-05,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+CHACU,Tessera Defense & Homeland Security Inc.,2018-12-14,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+HHHHU,Scienjoy Holding Corp,2019-02-06,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+TREBU,"System1, Inc.",2020-06-17,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+DGNRU,CCC Intelligent Solutions Holdings Inc.,2020-08-14,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+STPKU,"STEM, INC.",2020-08-18,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+ACACU,"PlayStudios, Inc.",2020-10-23,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+DMYIU,"ionQ, Inc.",2020-11-13,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+TINVU,Grindr Inc.,2020-11-24,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+LOKBU,Navitas Semiconductor Corp,2020-12-03,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+KINZU,CXApp Inc.,2020-12-15,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+VIIAU,"Parabolic Technologies, Inc.",2020-12-23,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+FWAA,"SmartRent, Inc.",2021-02-05,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+DHCAU,Brand Engagement Network Inc.,2021-03-02,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+SNIIU,"Rigetti Computing, Inc.",2021-03-02,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+DMYQU,Planet Labs PBC,2021-03-05,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+ATSPU,"SOUNDHOUND AI, INC.",2021-03-11,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+RTPYU,"Aurora Innovation, Inc.",2021-03-16,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+PLMIU,VEEA INC.,2021-03-16,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+BYTSU,"Airship AI Holdings, Inc.",2021-03-19,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+KVSB,"Nextdoor Holdings, Inc.",2021-03-24,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+CLAYU,"MOBIX LABS, INC",2021-07-20,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+DWACU,Trump Media & Technology Group Corp.,2021-09-03,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+RNERU,HUB CYBER SECURITY LTD,2021-10-05,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+SMAPU,"MultiSensor AI Holdings, Inc.",2021-10-19,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+CNDBU,"GCT Semiconductor Holding, Inc.",2021-11-04,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+WAVSU,"Cycurion, Inc.",2022-01-12,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+WNNRU,"Zapata Quantum, Inc.",2022-01-13,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+CSLMU,FUSEMACHINES INC,2022-01-13,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+AACTU,"Kodiak AI, Inc.",2023-04-21,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+NBRGU,Newbridge Acquisition Ltd,2026-01-30,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+CMIIU,"Elroy Air, Inc.",2026-02-11,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+TRADU,APEX Tech Acquisition Inc.,2026-02-26,EXCLUDE_SPAC,,,,,,,,,,,"Blank-check SPAC unit IPO ($10 shell, $0 operating revenue at IPO date). Must exclude from IPO valuation regression."
+NA,Nano Labs Ltd,2022-07-12,FIX_TICKER_NA,Trad_Tech,Non_AI,,,,,,,,,Ticker 'NA' was parsed by pandas as NaN ('nan'). Read CSV with keep_default_na=False. Crypto/HTC ASIC chipmaker at 2022 IPO.
+ONNN,ON SEMICONDUCTOR CORP,2000-04-28,PATCH_FINANCIALS,Trad_Tech,Non_AI,798.7,,,28.22,2.04,,,,"PARTIAL PERIOD WARNING: Aug 4 - Dec 31, 1999 (~5 months post-Motorola carve-out) rev=$798.7M, GP=$225.4M."
+MOSY,Peraso Inc. (MoSys),2001-06-28,PATCH_FINANCIALS,Trad_Tech,Non_AI,14.343,15.356,-6.6,58.83,,1.33,1.0,23.098,FY2000 audited; Q1 2001 pro forma basic shares = 23.098M.
+OMCL,"OMNICELL, INC.",2001-08-07,PATCH_FINANCIALS,Trad_Tech,Non_AI,67.4,,,,,,,,FY2000 revenue $67.4M stated in prospectus summary text.
+SYNA,SYNAPTICS Inc,2002-01-29,PATCH_FINANCIALS,Trad_Tech,Non_AI,73.698,43.447,69.63,31.06,15.73,,,,"FY2001 (ended Jun 30, 2001) audited."
+NFLX,NETFLIX INC,2002-05-23,PATCH_FINANCIALS,Trad_Tech,Non_AI,75.912,35.894,111.49,34.26,,-38.618,0.0,14.834,FY2001 audited; Q1 2002 pro forma basic shares = 14.834M (supplemental pro forma 15.701M).
+STX,Seagate Technology Holdings plc,2002-12-11,PATCH_FINANCIALS,Trad_Tech,Non_AI,6023.0,,,25.87,11.31,305.0,1.0,401.0,"Pro forma annual financials (excluding XIOtech); basic shares = 401M, diluted = 428M."
+MPWR,"MONOLITHIC POWER SYSTEMS, INC.",2004-11-19,PATCH_FINANCIALS,Trad_Tech,Non_AI,24.204,12.206,98.3,54.84,22.69,-3.036,0.0,22.267,FY2003 audited (9M 2004 rev was $32.796M -> TTM $40.959M); 9M 2004 pro forma shares = 22.267M.
+SIMO,Silicon Motion Technology CORP,2005-06-30,PATCH_FINANCIALS,Trad_Tech,Non_AI,68.872,,136.78,41.18,11.01,8.519,1.0,26.353,FY2004 US$ translated; YoY growth computed in NT$. Q1 2005 shares = 105.412M ordinary = 26.353M ADSs (4:1 ratio).
+FSLR,"FIRST SOLAR, INC.",2006-11-17,PATCH_FINANCIALS,Trad_Tech,Non_AI,48.063,13.522,255.44,34.5,4.94,-6.462,0.0,53.757,FY2005 audited; 9M 2006 basic shares = 53.757M.
+NLST,NETLIST INC,2006-11-30,PATCH_FINANCIALS,Trad_Tech,Non_AI,79.856,143.659,-44.41,7.47,3.71,-2.347,0.0,11.072,FY2005 audited; 9M 2006 basic shares = 11.072M (diluted 15.248M).
+GSIT,GSI TECHNOLOGY INC,2007-03-29,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,27.534,Post-IPO common shares outstanding = 27.534M.
+BLSW,"Bridgeline Digital, Inc.",2007-06-29,PATCH_FINANCIALS,Trad_Tech,Non_AI,8.235,5.769,42.75,53.75,,-1.448,0.0,4.275,"FY2006 (ended Sep 30, 2006) audited; 6M Mar 2007 weighted avg shares = 4.275M."
+CALX,"CALIX, INC",2010-03-24,PATCH_FINANCIALS,Trad_Tech,Non_AI,232.947,250.463,-6.99,32.9,19.8,-22.441,0.0,28.991,FY2009 audited; FY2009 pro forma shares = 28.991M.
+AOSL,ALPHA & OMEGA SEMICONDUCTOR Ltd,2010-04-29,PATCH_FINANCIALS,Trad_Tech,Non_AI,185.076,248.03,-25.38,21.07,10.36,-0.542,0.0,18.651,"FY2009 (ended Jun 30, 2009) audited; 6M Dec 2009 pro forma basic shares = 18.651M."
+MX,MagnaChip Semiconductor CORP,2011-03-11,PATCH_FINANCIALS,Trad_Tech,Non_AI,770.4,560.1,37.55,31.62,10.84,74.1,1.0,,FY2010 audited; FY2009 combined predecessor (10M $449.0M) + successor (2M $111.1M) = $560.1M.
+VNET,"VNET Group, Inc.",2011-04-21,PATCH_FINANCIALS,Trad_Tech,Non_AI,79.576,,67.46,24.44,3.79,-37.525,0.0,71.526,FY2010 US$ translated; YoY growth in RMB. Ordinary shares = 71.526M (verify ADS ratio).
+WB,WEIBO Corp,2014-04-14,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,-38.115,0.0,188.891,FY2013 net loss and pro forma as-adjusted shares (1 ADS = 1 ordinary share).
+XNET,Xunlei Ltd,2014-06-24,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,63.862,Post-IPO 319.311M common shares / 5 shares per ADS = 63.862M ADSs.
+BABA,Alibaba Group Holding Ltd,2014-09-19,PATCH_FINANCIALS,Trad_Tech,Non_AI,8463.0,,52.11,74.54,9.7,3772.0,1.0,,"FY2014 (ended Mar 31, 2014) US$ translated; YoY growth in RMB."
+TEAM,Atlassian Corp,2015-12-10,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,1.0,187.113,Q1 FY16 pro forma basic shares = 187.113M (diluted 205.827M); positive pro forma EPS ($0.04/$0.03).
+ATMR,Atomera Inc,2016-08-05,PATCH_FINANCIALS,Trad_Tech,Non_AI,0.0,0.0,,,,-9.512,0.0,,Pre-revenue ($0 FY2015 & FY2014); route to pre_revenue_cohort.csv.
+TTD,"Trade Desk, Inc.",2016-09-21,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,38.229,Post-IPO Class A + Class B shares = 38.229M.
+MDB,"MongoDB, Inc.",2017-10-19,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,48.968,Post-IPO Class A + Class B shares = 48.968M.
+PAGS,PagSeguro Digital Ltd.,2018-01-24,PATCH_FINANCIALS,Trad_Tech,Non_AI,359.3,,68.68,45.2,,40.3,1.0,,FY2016 US$ translated; YoY growth in BRL.
+DBX,"DROPBOX, INC.",2018-03-23,PATCH_FINANCIALS,Trad_Tech,Non_AI,1106.8,844.8,31.01,66.67,34.36,-111.7,0.0,358.6,FY2017 audited; FY2017 pro forma basic shares = 358.6M.
+BILI,Bilibili Inc.,2018-03-28,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,278.483,Post-IPO total ordinary shares = 278.483M (1 ADS = 1 share).
+CLPS,CLPS Inc,2018-05-24,PATCH_FINANCIALS,Trad_Tech,Non_AI,31.362,29.024,8.05,40.47,13.5,2.221,1.0,11.29,"FY2017 (ended Jun 30, 2017) audited."
+JG,Aurora Mobile Ltd,2018-07-26,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,0.0,69.652,Pro forma weighted-average ADSs = 69.652M; loss-making.
+PDD,PDD Holdings Inc.,2018-07-26,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,1107.786,"Post-IPO 4,431.145M ordinary shares / 4 shares per ADS = 1,107.786M ADSs."
+OPRA,Opera Ltd,2018-07-27,PATCH_FINANCIALS,Trad_Tech,Non_AI,128.893,107.285,20.14,,,,1.0,,FY2017 operating revenue $128.893M vs FY2016 pro forma $107.285M; operating profit $10.239M.
+SFET,Alarum Technologies Ltd.,2018-08-17,PATCH_FINANCIALS,Trad_Tech,Non_AI,1.096,0.843,30.01,46.81,146.72,-5.313,0.0,,FY2017 audited.
+NET,"CloudFlare, Inc.",2019-09-13,PATCH_FINANCIALS,Trad_Tech,Non_AI,192.674,134.915,42.81,77.4,28.27,-87.164,0.0,,FY2018 audited (6M 2019 basic shares 85.382M excludes preferred conversion; pull post-IPO shares from Q3 2019 10-Q).
+API,"Agora, Inc.",2020-06-26,PATCH_FINANCIALS,Trad_Tech,Non_AI,64.429,43.657,47.58,68.31,36.67,-6.177,0.0,,FY2019 audited.
+YALA,Yalla Group Ltd,2020-09-30,PATCH_FINANCIALS,Trad_Tech,Non_AI,63.465,42.371,49.78,67.62,2.52,28.925,1.0,73.394,FY2019 audited.
+PUBM,"PubMatic, Inc.",2020-12-09,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,47.827,Post-IPO Class A + Class B shares = 47.827M.
+CERT,"Certara, Inc.",2020-12-11,PATCH_FINANCIALS,Trad_Tech,Non_AI,208.511,163.719,27.36,61.74,5.58,-8.926,0.0,,FY2019 audited.
+MSGM,Motorsport Games Inc.,2021-01-13,PATCH_FINANCIALS,Trad_Tech,Non_AI,16.112,9.567,68.41,67.34,21.34,2.374,1.0,,"PARTIAL PERIOD WARNING: 9M ended Sep 30, 2020 vs 9M 2019 (annualize or verify FY2020)."
+TUYA,Tuya Inc.,2021-03-18,PATCH_FINANCIALS,Trad_Tech,Non_AI,179.874,105.789,70.03,34.43,43.05,-66.912,0.0,,FY2020 audited.
+MOVE,"Corvex, Inc. (Movano)",2021-03-23,PATCH_FINANCIALS,Trad_Tech,Non_AI,0.0,0.0,,,,-13.031,0.0,17.161,Pre-revenue ($0 FY2020); pro forma shares = 17.161M. Route to pre_revenue_cohort.csv.
+MNDY,monday.com Ltd.,2021-06-10,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,38.892,"Pro forma ordinary shares as of Mar 31, 2021 = 38.892M."
+S,"SentinelOne, Inc.",2021-06-30,PATCH_FINANCIALS,,,93.056,46.474,100.23,57.73,67.1,-117.573,0.0,215.164,"FY2021 (ended Jan 31, 2021) audited; Q1 FY22 pro forma shares = 215.164M. Retain existing category."
+RSKD,RISKIFIED LTD.,2021-07-29,PATCH_FINANCIALS,,,169.74,130.555,30.01,54.69,21.59,-11.347,0.0,,FY2020 audited (basic shares 14.465M excludes preferred conversion). Retain existing category.
+NRDS,"NERDWALLET, INC.",2021-11-04,PATCH_FINANCIALS,Trad_Tech,Non_AI,245.3,228.3,7.45,91.32,20.75,5.3,1.0,56.7,FY2020 audited; 9M 2021 pro forma shares = 56.7M.
+IOT,Samsara Inc.,2021-12-15,PATCH_FINANCIALS,,,249.905,119.865,108.49,69.83,39.91,-210.208,0.0,465.573,"FY2021 (ended Jan 30, 2021) audited; 9M Oct 2021 pro forma shares = 465.573M. Retain existing category."
+LCFY,Locafy Ltd,2022-03-25,PATCH_FINANCIALS,Trad_Tech,Non_AI,1.644,1.489,10.38,,,-0.747,0.0,,"FY2021 (ended Jun 30, 2021) reported in AUD (A$2.191M rev, -A$0.996M net loss); converted at 0.75 AUD/USD."
+MNDR,Mobile-health Network Solutions,2024-04-10,PATCH_FINANCIALS,Trad_Tech,Non_AI,7.875,6.989,12.68,13.9,,-3.213,0.0,,"FY2023 (ended Jun 30, 2023) audited; pre-split shares (108,311) excluded pending post-IPO share count."
+JUNE,SuperX AI Technology Ltd,2024-04-17,PATCH_FINANCIALS,,,,,,,,,,10.714,"Pre-IPO ordinary shares = 10.714M (Jun 30, 2023 balance sheet)."
+ORKT,ORANGEKLOUD TECHNOLOGY INC.,2024-07-25,PATCH_FINANCIALS,Trad_Tech,Non_AI,4.616,,-14.86,47.17,9.47,-0.991,0.0,,FY2023 US$ translated; YoY growth in SGD.
+ZENA,"ZenaTech, Inc.",2024-10-01,PATCH_FINANCIALS,,,0.962,0.857,12.27,,,-0.353,0.0,17.016,"PARTIAL PERIOD WARNING: 6M ended Jun 30, 2024 vs 6M 2023; common shares = 17.016M."
+ZSPC,"zSpace, Inc.",2024-12-05,PATCH_FINANCIALS,Trad_Tech,Non_AI,43.922,35.784,22.74,38.46,9.6,-13.036,0.0,22.557,FY2023 audited; 9M 2024 pro forma as-adjusted shares = 22.557M.
+DGNX,Diginex Ltd,2025-01-22,PATCH_FINANCIALS,Trad_Tech,Non_AI,1.3,1.626,-20.07,,,-4.871,0.0,,"FY2024 (ended Mar 31, 2024) audited."
+LHSW,Lianhe Sowell International Group Ltd,2025-04-03,PATCH_FINANCIALS,,,36.599,,,21.75,,2.818,1.0,,"FY2024 (ended Mar 31, 2024) audited."
+BLIV,BeLive Holdings,2025-04-04,PATCH_FINANCIALS,Trad_Tech,Non_AI,2.302,3.121,-26.24,54.96,,-1.56,0.0,,"FY2023 reported in SGD (S$3.090M rev, -S$2.094M net loss); converted at 0.745 SGD/USD."
+MGRT,Mega Fortune Co Ltd,2025-07-16,PATCH_FINANCIALS,Trad_Tech,Non_AI,3.326,3.248,2.42,53.91,,0.402,1.0,,"FY2024 (ended Sep 30, 2024) audited."
+DKI,DarkIris Inc.,2025-08-08,PATCH_FINANCIALS,Trad_Tech,Non_AI,5.205,2.921,78.19,27.9,,0.907,1.0,16.0,"PARTIAL PERIOD WARNING: 6M ended Mar 31, 2025 vs 6M 2024; shares = 16.000M."
+TGHL,GrowHub Ltd,2025-08-28,PATCH_FINANCIALS,Trad_Tech,Non_AI,0.173,,84.4,,,-1.73,0.0,21.55,FY2024 US$ translated; YoY growth in SGD; basic/diluted shares = 21.550M.
+RPGL,Republic Power Group Ltd,2025-10-14,PATCH_FINANCIALS,Trad_Tech,Non_AI,,,,,,,,17.35,Post-IPO Class A (17.25M) + Class B (0.10M) = 17.350M shares.
+BRAI,Braiin Ltd,2026-02-12,PATCH_FINANCIALS,,,0.0,0.0,,,,-1.973,0.0,,Pre-revenue ($0 FY2025 & FY2024); route to pre_revenue_cohort.csv.
+CBRS,Cerebras Systems Inc.,2026-05-14,PATCH_FINANCIALS,AI_Core,AI_Infrastructure,509.991,290.252,75.71,39.03,47.71,237.827,1.0,171.821,FY2025 audited (GAAP net income positive due to $390.7M non-op income; operating loss -$145.9M). Diluted pre-IPO shares 171.821M.
+VIDA,Vida Global Inc.,2026-05-15,PATCH_FINANCIALS,Trad_Tech,Non_AI,0.551,0.014,3728.52,15.65,,-2.898,0.0,1.049,FY2025 audited; weighted avg shares = 1.049M.

@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": true,
+  "top_customer_pct": 16.0,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "Ambarella provides video compression and image processing semiconductors for cameras. It is traditional semiconductor technology with high customer concentration and a founder CEO."
+}

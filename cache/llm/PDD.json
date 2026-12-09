@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "PDD Holdings operates an e-commerce platform. While it mentions AI/ML capabilities, removing them does not halt the core business, making it Trad_Tech and Non_AI."
+}

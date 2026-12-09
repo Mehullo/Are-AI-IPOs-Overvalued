@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": false,
+  "confidence": 5,
+  "rationale": "Upwork is an online freelance marketplace platform. Machine learning is merely an add-on feature, making it Trad_Tech and Non_AI."
+}

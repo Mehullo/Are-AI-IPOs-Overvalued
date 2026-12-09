@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "Richtech Robotics develops and sells commercial service robots (hardware/AMRs). Removing AI does not halt the core hardware/robotics business, classified as Trad_Tech and Non_AI."
+}

@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "AI_Application",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "CrowdStrike is a cloud-based cybersecurity platform with AI features (Trad_Tech, AI_Application). George Kurtz is the co-founder and CEO (founder_led: true)."
+}

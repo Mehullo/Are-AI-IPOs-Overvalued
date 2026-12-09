@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 4,
+  "rationale": "Palantir builds data integration and analytics platforms, classified as Trad_Tech and Non_AI under the Standstill Test. The firm is founder-led."
+}

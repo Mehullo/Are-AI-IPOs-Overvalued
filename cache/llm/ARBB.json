@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": true,
+  "top_customer_pct": 34.8,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "Company provides IoT systems and smart building/agriculture solutions, not core AI. High customer concentration disclosed (>10% and >30%)."
+}

@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": false,
+  "confidence": 5,
+  "rationale": "DigitalOcean is a cloud computing platform offering infrastructure and developer tools. AI is not core to its business."
+}

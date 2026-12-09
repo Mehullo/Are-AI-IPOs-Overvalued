@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "AI_Infrastructure",
+  "customer_conc_flag": true,
+  "top_customer_pct": 29.0,
+  "founder_led": null,
+  "confidence": 4,
+  "rationale": "Company provides high-performance computing hardware and GPU/SSD storage for various applications like defense and AI. Top customer represents 29 percent."
+}

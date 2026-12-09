@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": true,
+  "top_customer_pct": 62.0,
+  "founder_led": null,
+  "confidence": 5,
+  "rationale": "Company manufactures valves and pipe fittings for clean industries, showing no AI involvement. Customer concentration exceeds 10% threshold."
+}

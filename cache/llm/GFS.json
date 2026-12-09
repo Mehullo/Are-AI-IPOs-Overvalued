@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "AI_Infrastructure",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": false,
+  "confidence": 4,
+  "rationale": "Globalfoundries is a pure-play semiconductor foundry manufacturing diverse integrated circuits. AI is an end market, not the core product. CEO Thomas Caulfield is not a founder."
+}

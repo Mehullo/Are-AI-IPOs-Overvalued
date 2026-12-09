@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 3,
+  "rationale": "Company name contains AI, but prospectus text lacks sufficient product details to confirm AI-first core operations; CEO is explicitly identified as founder."
+}

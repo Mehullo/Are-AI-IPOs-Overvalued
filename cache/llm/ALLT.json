@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 4,
+  "rationale": "Allot provides broadband service optimization and deep packet inspection technology, representing traditional networking technology rather than AI core technology."
+}

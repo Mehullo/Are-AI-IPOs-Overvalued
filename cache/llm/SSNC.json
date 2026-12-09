@@ -1,0 +1,9 @@
+{
+  "category": "Trad_Tech",
+  "ai_tier": "Non_AI",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": true,
+  "confidence": 5,
+  "rationale": "SS&C Technologies provides financial software and services for asset management. It is traditional enterprise SaaS without AI as a core dependency."
+}

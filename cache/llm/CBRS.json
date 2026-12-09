@@ -1,0 +1,9 @@
+{
+  "category": "AI_Core",
+  "ai_tier": "AI_Infrastructure",
+  "customer_conc_flag": false,
+  "top_customer_pct": null,
+  "founder_led": null,
+  "confidence": 4,
+  "rationale": "Cerebras builds wafer-scale processors and AI infrastructure systems, making removing AI halt its core product entirely."
+}
