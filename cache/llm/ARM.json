@@ -1,9 +1,0 @@
-{
-  "category": "AI_Core",
-  "ai_tier": "AI_Infrastructure",
-  "customer_conc_flag": true,
-  "top_customer_pct": 24.0,
-  "founder_led": false,
-  "confidence": 5,
-  "rationale": "Arm provides foundational semiconductor IP and CPU architecture essential for computing and AI workloads globally, with significant revenue concentration."
-}

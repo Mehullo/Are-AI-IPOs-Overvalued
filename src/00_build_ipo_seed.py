@@ -26,6 +26,7 @@ CACHE_SEC_DIR = BASE_DIR / "cache" / "sec"
 NASDAQ_CACHE_DIR = CACHE_SEC_DIR / "nasdaq_ipo"
 CACHE_LLM_DIR = BASE_DIR / "cache" / "llm"
 OUTPUT_CSV = DATA_DIR / "raw_ipo_seed.csv"
+ISSUANCE_CSV = DATA_DIR / "nasdaq_issuance_counts.csv"
 
 START_YM = "1999-01"
 END_YM = "2026-05"
@@ -448,5 +449,38 @@ def main() -> None:
     print(f"  TOTAL: {len(df_out)}")
 
 
+def export_nasdaq_issuance_counts() -> pd.DataFrame:
+    """Aggregate real market-wide NASDAQ IPO calendar counts (1997-2026) from cache."""
+    rows: list[dict[str, Any]] = []
+    for fp in sorted(NASDAQ_CACHE_DIR.glob("*.json")):
+        ym = fp.stem
+        try:
+            year = int(ym[:4])
+            month = int(ym[5:7])
+        except ValueError:
+            continue
+        with fp.open("r", encoding="utf-8") as f:
+            payload = json.load(f)
+        priced = ((payload.get("data") or {}).get("priced") or {}).get("rows") or []
+        n_all = len(priced)
+        n_op = sum(
+            1 for r in priced if not NON_OPERATING_NAME_RE.search(str(r.get("companyName") or ""))
+        )
+        rows.append(
+            {
+                "ym": ym,
+                "ipo_year": year,
+                "ipo_month": month,
+                "n_all_ipos": n_all,
+                "n_operating_ipos": n_op,
+            }
+        )
+    df_iss = pd.DataFrame(rows).sort_values("ym").reset_index(drop=True)
+    df_iss.to_csv(ISSUANCE_CSV, index=False)
+    print(f"Exported {len(df_iss)} monthly NASDAQ IPO issuance rows to {ISSUANCE_CSV.name}")
+    return df_iss
+
+
 if __name__ == "__main__":
+    export_nasdaq_issuance_counts()
     main()

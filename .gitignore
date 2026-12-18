@@ -1,0 +1,17 @@
+# Secrets & environment
+.env
+.venv/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Local caches & temporary working folders
+cache/
+fixes/
+
+# Windows / OneDrive metadata
+desktop.ini
+Thumbs.db
+.tmp.driveupload/

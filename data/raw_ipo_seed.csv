@@ -1,4 +1,26 @@
 cik,ticker,company_name,ipo_date,issue_price,shares_offered,exchange,sic_code,sic_description
+0000936395,CIEN,CIENA CORP,1997-02-07,23.0,5000000.0,Nasdaq National Market,3661,Telephone & Telegraph Apparatus
+0001019034,SACM,BIO KEY INTERNATIONAL INC,1997-02-21,6.0,1100000.0,OTCBB,7372,Services-Prepackaged Software
+0001938569,PALX,PALEX INC,1997-03-20,7.5,3000000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
+0000917273,RMBS,RAMBUS INC,1997-05-14,12.0,2750000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
+0001099590,MELI,ESHARE COMMUNICATIONS INC,1997-06-05,10.0,3500000.0,Nasdaq National Market,7389,"Services-Business Services, NEC"
+0001036262,INTT,INTEST CORP,1997-06-17,7.5,2275000.0,Nasdaq National Market,3825,Instruments For Meas & Testing of  Electricity & Elec Signals
+0000087050,NEON,NEW ERA OF NETWORKS INC,1997-06-18,12.0,2760000.0,Nasdaq National Market,3679,"Electronic Components, NEC"
+0001023731,EGHT,8X8 INC /DE/,1997-07-02,6.5,3600000.0,Nasdaq National Market,7374,Services-Computer Processing & Data Preparation
+0001040470,AEHR,AEHR TEST SYSTEMS,1997-08-15,12.0,3600000.0,Nasdaq National Market,3825,Instruments For Meas & Testing of  Electricity & Elec Signals
+0001039065,OSIS,OSI SYSTEMS INC,1997-10-02,13.5,3700000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
+0001036044,SCMM,"INVE Technologies, Inc.",1997-10-07,13.0,3370000.0,Nasdaq National Market,3577,"Computer Peripheral Equipment, NEC"
+0000833640,POWI,POWER INTEGRATIONS INC,1997-12-12,8.0,4000000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
+0001014473,VRSN,VERISIGN INC/CA,1998-01-30,14.0,3000000.0,Nasdaq National Market,7371,Services-Computer Programming Services
+0001049521,MRCY,MERCURY SYSTEMS INC,1998-01-30,10.5,3500000.0,Nasdaq National Market,3670,Electronic Components & Accessories
+0001050377,PCCC,PC CONNECTION INC,1998-03-03,17.5,3125000.0,Nasdaq National Market,5045,Wholesale-Computers & Peripheral Equipment & Software
+0001056696,MANH,MANHATTAN ASSOCIATES INC,1998-04-23,15.0,3500000.0,Nasdaq National Market,7372,Services-Prepackaged Software
+0001047127,AMKR,"AMKOR TECHNOLOGY, INC.",1998-05-01,11.0,35000000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
+0001051627,AXTI,AXT INC,1998-05-21,10.0,2500000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
+0001058290,CTSH,COGNIZANT TECHNOLOGY SOLUTIONS CORP,1998-06-19,10.0,2917000.0,Nasdaq National Market,7371,Services-Computer Programming Services
+0001768267,CRNC,STAMPEDE WORLDWIDE INC,1998-08-19,7.99,839452.0,OTCBB,7372,Services-Prepackaged Software
+0001039280,MIRG,NETSOL TECHNOLOGIES INC,1998-09-24,5.15,774065.0,OTCBB,7372,Services-Prepackaged Software
+0001065088,EBAY,EBAY INC,1998-09-24,18.0,3500000.0,Nasdaq National Market,7389,"Services-Business Services, NEC"
 0001805651,MKTW,MARKETWATCH MEDIA INC,1999-01-15,17.0,2750000.0,Nasdaq National Market,7372,Services-Prepackaged Software
 0001045810,NVDA,NVIDIA CORP,1999-01-22,12.0,3500000.0,Nasdaq National Market,3674,Semiconductors & Related Devices
 0001940941,MFI,MICROFINANCIAL INC,1999-02-05,15.0,4000000.0,New York Stock Exchange,7371,Services-Computer Programming Services

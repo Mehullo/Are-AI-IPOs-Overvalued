@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": true,
-  "confidence": 5,
-  "rationale": "Remitly is a digital financial services and remittance provider using machine learning for fraud scoring, classifying it as Trad_Tech."
-}

@@ -1,9 +1,0 @@
-{
-  "category": "AI_Core",
-  "ai_tier": "AI_Infrastructure",
-  "customer_conc_flag": true,
-  "top_customer_pct": 38.0,
-  "founder_led": false,
-  "confidence": 5,
-  "rationale": "Ambiq Micro provides ultra-low power semiconductor solutions and SoCs enabling edge AI compute, facing high customer concentration and led by a non-founder CEO."
-}

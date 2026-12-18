@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": false,
-  "confidence": 4,
-  "rationale": "Dynatrace is an enterprise cloud monitoring and APM platform using AI features as an add-on, classifying it as Trad_Tech."
-}

@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": true,
-  "confidence": 5,
-  "rationale": "Datadog is a cloud monitoring and analytics SaaS platform. Top 10 customers represent 14% of ARR, no single customer >5%. CEO is co-founder."
-}

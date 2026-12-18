@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "AI_Infrastructure",
-  "customer_conc_flag": true,
-  "top_customer_pct": 15.3,
-  "founder_led": null,
-  "confidence": 5,
-  "rationale": "Arteris provides semiconductor IP for on-chip communication supporting various applications including AI. Customer concentration exceeds 10% (Intel at 15.3%)."
-}

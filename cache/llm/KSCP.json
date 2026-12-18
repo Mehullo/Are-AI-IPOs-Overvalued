@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": null,
-  "confidence": 1,
-  "rationale": "Missing prospectus text prevents verification of AI reliance, customer concentration, and leadership status, resulting in low confidence."
-}

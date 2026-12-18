@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "AI_Application",
-  "customer_conc_flag": true,
-  "top_customer_pct": 98.0,
-  "founder_led": false,
-  "confidence": 5,
-  "rationale": "Odysight provides vision-based predictive maintenance solutions leveraging AI. It is classified as Trad_Tech due to being an AI-application IoT/hardware system. Customer concentration is high."
-}

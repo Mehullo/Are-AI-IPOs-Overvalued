@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": 8.6,
-  "founder_led": false,
-  "confidence": 5,
-  "rationale": "Company manufactures traditional semiconductor components and standard analog/logic devices without AI dependency. Top customer is 8.6% (under 10% threshold)."
-}

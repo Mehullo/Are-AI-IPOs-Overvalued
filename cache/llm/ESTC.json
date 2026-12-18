@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": true,
-  "confidence": 4,
-  "rationale": "Elastic is a search and data analytics platform company, not an AI-first enterprise. CEO Shay Banon is a founder."
-}

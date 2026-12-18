@@ -1,9 +1,0 @@
-{
-  "category": "AI_Core",
-  "ai_tier": "AI_Infrastructure",
-  "customer_conc_flag": true,
-  "top_customer_pct": null,
-  "founder_led": null,
-  "confidence": 5,
-  "rationale": "SharonAI provides specialized GPU-heavy cloud infrastructure and HPC for AI workloads. 99% of revenue is concentrated in three customers."
-}

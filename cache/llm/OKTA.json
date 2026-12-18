@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": null,
-  "confidence": 4,
-  "rationale": "Okta provides cloud-based identity and access management solutions, classified as traditional enterprise SaaS technology without core AI dependency."
-}

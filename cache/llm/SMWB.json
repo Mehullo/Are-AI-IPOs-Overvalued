@@ -1,9 +1,0 @@
-{
-  "category": "Trad_Tech",
-  "ai_tier": "Non_AI",
-  "customer_conc_flag": false,
-  "top_customer_pct": null,
-  "founder_led": true,
-  "confidence": 4,
-  "rationale": "Similarweb provides digital intelligence and web analytics SaaS. While machine learning is utilized, the core product is standard SaaS rather than AI-first."
-}

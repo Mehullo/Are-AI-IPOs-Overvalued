@@ -33,7 +33,10 @@ MAX_RETRIES = 5
 
 AI_KEYWORD_RE = re.compile(
     r"(?:(?i:artificial intelligence|machine learning|deep learning|"
-    r"neural network|large language model|generative AI)|\bAI\b|\bLLM\b)"
+    r"neural network|neural|large language model|generative AI|generative|"
+    r"foundation model|autonomous (?:driving|vehicle|system)|computer vision|"
+    r"robotic|self-driving|inference|accelerat(?:ed|or) computing|"
+    r"natural language processing|predictive analytics)|\bAI\b|\bLLM\b|\bGPU\b)"
 )
 
 SUMMARY_HEADING_RE = re.compile(

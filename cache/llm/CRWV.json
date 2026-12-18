@@ -1,9 +1,0 @@
-{
-  "category": "AI_Core",
-  "ai_tier": "AI_Infrastructure",
-  "customer_conc_flag": true,
-  "top_customer_pct": null,
-  "founder_led": true,
-  "confidence": 5,
-  "rationale": "CoreWeave provides specialized cloud infrastructure and GPU computing power specifically for AI workloads, with clear customer concentration and a founder-led executive team."
-}
